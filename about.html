@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Stackly</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="preloader"><div class="loader-spinner"></div></div>
+<button class="back-to-top" onclick="scrollToTop()" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+
+<header>
+  <nav>
+    <a href="index.html" class="logo"><img src="assets/logo (1).webp" alt="TechStore" style="height:40px;width:auto;"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="deals.html">Deals</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li class="mobile-only"><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+      <li class="mobile-only"><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <a href="cart.html" style="color:var(--primary);font-weight:600;text-decoration:none;"><i class="fas fa-shopping-cart"></i> Cart</a>
+      <a href="login.html" class="btn btn-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+</header>
+
+<section class="page-header" style="padding:140px 20px;min-height:80vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:none;"><video autoplay muted loop playsinline style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;"><source src="assets/about%20background.mp4" type="video/mp4"></video><div style="position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(13,27,62,0.7),rgba(22,33,62,0.7));z-index:1;"></div><div style="position:relative;z-index:2;">  <h1><i class="fas fa-store"></i> About TechStore</h1>  <p>Your trusted destination for premium electronics since 2018</p></div></section>
+
+<section style="padding:80px 20px;background:var(--white);">
+  <div class="container" style="max-width:800px;">
+    <div class="reveal">
+      <h2 style="font-size:32px;font-weight:800;margin-bottom:20px;">Our Story</h2>
+      <p style="color:var(--gray);line-height:1.9;margin-bottom:20px;">Stackly was founded in 2018 with a simple vision — to make premium technology accessible to everyone in India. What started as a small online store has grown into one of the country's most trusted electronics retailers.</p>
+      <p style="color:var(--gray);line-height:1.9;margin-bottom:20px;">We partner with over 500 global brands to bring you the latest gadgets, from cutting-edge laptops and smartphones to smart home devices and audio equipment. Our warehouse in Bengaluru spans 50,000 sq ft and ships thousands of orders every day.</p>
+      <p style="color:var(--gray);line-height:1.9;">Our team of 200+ tech enthusiasts works tirelessly to ensure you get the best products at the best prices, with a shopping experience that's smooth, secure, and satisfying.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding:80px 20px;background:var(--light);">
+  <div class="container" style="max-width:1200px;">
+    <div class="section-title reveal">
+      <h2>Our Values</h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-card reveal"><span class="tech-icon"><i class="fas fa-heart"></i></span><h3>Customer First</h3><p>Everything we do is designed with our customers in mind.</p></div>
+      <div class="tech-card reveal"><span class="tech-icon"><i class="fas fa-check-circle"></i></span><h3>Trust & Transparency</h3><p>Honest pricing, genuine products, clear policies.</p></div>
+      <div class="tech-card reveal"><span class="tech-icon"><i class="fas fa-rocket"></i></span><h3>Innovation</h3><p>We constantly evolve to bring you the latest tech.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:80px 20px;background:var(--light);">
+  <div class="container" style="max-width:1200px;">
+    <div class="section-title reveal">
+      <h2>Meet Our Team</h2>
+      <div class="title-line"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;">
+      <div class="tech-card reveal" style="text-align:center;padding:30px;">
+        <img src="assets/amit.webp" alt="Amit" style="width:100px;height:100px;border-radius:50%;object-fit:cover;margin-bottom:15px;">
+        <h3>Amit Sharma</h3>
+        <p style="color:var(--primary);font-weight:600;font-size:14px;">CEO & Founder</p>
+        <p style="color:var(--gray);font-size:13px;margin-top:8px;">Visionary leader with 15+ years in consumer electronics.</p>
+      </div>
+      <div class="tech-card reveal" style="text-align:center;padding:30px;">
+        <img src="assets/priya.webp" alt="Priya" style="width:100px;height:100px;border-radius:50%;object-fit:cover;margin-bottom:15px;">
+        <h3>Priya Patel</h3>
+        <p style="color:var(--primary);font-weight:600;font-size:14px;">Head of Operations</p>
+        <p style="color:var(--gray);font-size:13px;margin-top:8px;">Ensures every order reaches you on time, every time.</p>
+      </div>
+      <div class="tech-card reveal" style="text-align:center;padding:30px;">
+        <img src="assets/rahul.webp" alt="Rahul" style="width:100px;height:100px;border-radius:50%;object-fit:cover;margin-bottom:15px;">
+        <h3>Rahul Verma</h3>
+        <p style="color:var(--primary);font-weight:600;font-size:14px;">Tech Lead</p>
+        <p style="color:var(--gray);font-size:13px;margin-top:8px;">Drives innovation and keeps our platform ahead of the curve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:80px 20px;background:var(--white);text-align:center;">
+  <div class="container reveal">
+    <h2 style="font-size:32px;font-weight:800;margin-bottom:15px;">Join Millions of Happy Customers</h2>
+    <p style="color:var(--gray);margin-bottom:25px;">Experience the TechStore difference today.</p>
+    <a href="signup.html" class="btn btn-primary" style="padding:14px 40px;font-size:16px;"><i class="fas fa-user-plus"></i> Create Account</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+      <img src="assets/logo (1).webp" alt="TechStore">
+    </div>
+    <p style="color:var(--gray);font-size:13px;text-align:center;margin:10px 0;">Powered by <strong>Stackly</strong> — your trusted electronics marketplace platform.</p>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Shop <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="products.html#laptops">Laptops</a></li>
+          <li><a href="products.html#smartphones">Smartphones</a></li>
+          <li><a href="products.html#audio">Audio</a></li>
+          <li><a href="products.html#televisions">Televisions</a></li>
+          <li><a href="products.html#wearables">Wearables</a></li>
+          <li><a href="products.html#gaming">Gaming</a></li>
+          <li><a href="products.html#smart-home">Smart Home</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Customer Service <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="support.html">Help Center</a></li>
+          <li><a href="support.html">Returns & Exchange</a></li>
+          <li><a href="support.html">Shipping Info</a></li>
+          <li><a href="support.html">Order Tracking</a></li>
+          <li><a href="support.html">FAQs</a></li>
+          <li><a href="support.html">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Company <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="404.html">Careers</a></li>
+          <li><a href="404.html">Press Kit</a></li>
+          <li><a href="404.html">Privacy Policy</a></li>
+          <li><a href="404.html">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Us <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Tech Park,<br>Bengaluru, India 560001</p>
+        <p style="margin-top:10px;"><i class="fas fa-phone"></i> 0427-234567</p>
+        <p style="margin-top:10px;"><i class="fas fa-envelope"></i> support@techstore.in</p>
+        <div class="social-links">
+          <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">    &copy; 2026 TechStore. All rights reserved.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

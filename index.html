@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore - Your Ultimate Electronics Destination</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="preloader">
+  <div class="loader-spinner"></div>
+</div>
+
+<button class="back-to-top" onclick="scrollToTop()" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+
+<!-- ===== HEADER ===== -->
+<header>
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="assets/logo (1).webp" alt="TechStore" style="height:40px;width:auto;">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="deals.html">Deals</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li class="mobile-only"><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+      <li class="mobile-only"><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <a href="cart.html" style="color:var(--primary);font-weight:600;text-decoration:none;"><i class="fas fa-shopping-cart"></i> Cart</a>
+      <a href="login.html" class="btn btn-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== SECTION 1: HERO ===== -->
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="assets/Hero background.webp">
+    <source src="assets/hero bg video.mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fas fa-bolt"></i> Summer Mega Sale — Up to 60% OFF</div>
+    <h1>Discover the <span>Future</span> of Technology</h1>
+    <p>Premium electronics at unbeatable prices. From laptops to smart home devices — we've got everything you need.</p>
+    <div class="hero-buttons">
+      <a href="products.html" class="btn btn-primary"><i class="fas fa-shopping-bag"></i> Shop Now</a>
+      <a href="deals.html" class="btn btn-outline"><i class="fas fa-fire"></i> View Deals</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <h3><span class="counter" data-target="10">0</span><small>K+</small></h3>
+        <p>Products</p>
+      </div>
+      <div class="hero-stat">
+        <h3><span class="counter" data-target="2">0</span><small>M+</small></h3>
+        <p>Happy Customers</p>
+      </div>
+      <div class="hero-stat">
+        <h3><span class="counter" data-target="500">0</span><small>+</small></h3>
+        <p>Brands</p>
+      </div>
+      <div class="hero-stat">
+        <h3><span class="counter" data-target="99">0</span><small>%</small></h3>
+        <p>Satisfaction Rate</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 2: CATEGORIES ===== -->
+<section class="categories">
+  <div class="section-title reveal">
+    <h2>Shop by Category</h2>
+    <p>Find exactly what you're looking for</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="category-grid">
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-laptop"></i></span>
+      <h4>Laptops</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-mobile-alt"></i></span>
+      <h4>Smartphones</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-headphones"></i></span>
+      <h4>Audio</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-tv"></i></span>
+      <h4>Televisions</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-clock"></i></span>
+      <h4>Wearables</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-gamepad"></i></span>
+      <h4>Gaming</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-home"></i></span>
+      <h4>Smart Home</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-camera"></i></span>
+      <h4>Cameras</h4>
+    </div></a>
+    <a href="404.html"><div class="category-card reveal">
+      <span class="category-icon"><i class="fas fa-tablet-alt"></i></span>
+      <h4>Tablets</h4>
+    </div></a>
+  </div>
+</section>
+
+<!-- ===== SECTION 3: FEATURED PRODUCTS ===== -->
+<section class="featured">
+  <div class="section-title reveal">
+    <h2>Featured Products</h2>
+    <p>Top picks from our collection</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="product-grid">
+    <div class="product-card reveal">
+      <span class="product-badge best">Best Seller</span>
+      <img src="assets/laptop.webp" alt="Laptop" class="product-img" onclick="location.href='products.html#product-ultrabook'">
+      <h3>UltraBook Pro 16</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(234)</span></div>
+      <div>
+        <span class="price">₹89,999</span>
+        <span class="old-price">₹1,19,999</span>
+      </div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+    <div class="product-card reveal">
+      <span class="product-badge new">New</span>
+      <img src="assets/mobile.webp" alt="Phone" class="product-img" onclick="location.href='products.html#product-pixelpro'">
+      <h3>PixelPro X15</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(512)</span></div>
+      <div>
+        <span class="price">₹59,999</span>
+        <span class="old-price">₹79,999</span>
+      </div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+    <div class="product-card reveal">
+      <span class="product-badge">-40%</span>
+      <img src="assets/headphones.webp" alt="Headphones" class="product-img" onclick="location.href='products.html#product-soundmax'">
+      <h3>SoundMax Wireless</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(876)</span></div>
+      <div>
+        <span class="price">₹4,999</span>
+        <span class="old-price">₹8,499</span>
+      </div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+    <div class="product-card reveal">
+      <span class="product-badge new">New</span>
+      <img src="assets/smart_watch.webp" alt="Smart Watch" class="product-img" onclick="location.href='products.html#product-chronos'">
+      <h3>Chronos Ultra Watch</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(345)</span></div>
+      <div>
+        <span class="price">₹19,999</span>
+        <span class="old-price">₹29,999</span>
+      </div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: DEALS OF THE DAY ===== -->
+<section class="deals">
+  <div class="section-title reveal">
+    <h2>Deals of the Day</h2>
+    <p>Limited time offers — grab them before they're gone</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="deal-grid">
+    <div class="deal-card reveal">
+      <div class="discount">50%</div>
+      <h3>Smart TVs</h3>
+      <p>On select 4K LED TVs</p>
+      <div class="countdown">
+        <div class="countdown-item"><span class="num" id="days">00</span><span class="label">Days</span></div>
+        <div class="countdown-item"><span class="num" id="hours">00</span><span class="label">Hrs</span></div>
+        <div class="countdown-item"><span class="num" id="mins">00</span><span class="label">Mins</span></div>
+        <div class="countdown-item"><span class="num" id="secs">00</span><span class="label">Secs</span></div>
+      </div>
+    </div>
+    <div class="deal-card reveal">
+      <div class="discount">35%</div>
+      <h3>Wireless Audio</h3>
+      <p>Bluetooth speakers & headphones</p>
+    </div>
+    <div class="deal-card reveal">
+      <div class="discount">60%</div>
+      <h3>Phone Accessories</h3>
+      <p>Cases, chargers & more</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 5: BRANDS ===== -->
+<section class="brands">
+  <div class="section-title reveal">
+    <h2>Top Brands</h2>
+    <p>We partner with the best</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="brand-slider">
+    <div class="brand-row">
+      <span class="brand-item"><i class="fab fa-apple"></i> Apple</span>
+      <span class="brand-item"><i class="fab fa-samsung"></i> Samsung</span>
+      <span class="brand-item"><i class="fab fa-microsoft"></i> Microsoft</span>
+      <span class="brand-item"><i class="fab fa-amazon"></i> Amazon</span>
+    </div>
+    <div class="brand-row">
+      <span class="brand-item"><i class="fab fa-google"></i> Google</span>
+      <span class="brand-item"><i class="fas fa-bolt"></i> Xiaomi</span>
+      <span class="brand-item"><i class="fas fa-headphones"></i> Sony</span>
+      <span class="brand-item"><i class="fas fa-tv"></i> LG</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 6: NEW ARRIVALS ===== -->
+<section class="new-arrivals featured">
+  <div class="section-title reveal">
+    <h2>New Arrivals</h2>
+    <p>Be the first to own the latest tech</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="product-grid">
+    <div class="product-card reveal">
+      <span class="product-badge new">New</span>
+      <img src="assets/fit_track_pro.webp" alt="Smart Watch" class="product-img">
+      <h3>FitTrack Pro 2</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(89)</span></div>
+      <div><span class="price">₹12,999</span></div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+    <div class="product-card reveal">
+      <span class="product-badge new">New</span>
+      <img src="assets/camera.webp" alt="Camera" class="product-img">
+      <h3>SnapPro ZV-1</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(56)</span></div>
+      <div><span class="price">₹54,999</span></div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+    <div class="product-card reveal">
+      <span class="product-badge new">New</span>
+      <img src="assets/tablet.webp" alt="Tablet" class="product-img">
+      <h3>TabView Air 12</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(134)</span></div>
+      <div><span class="price">₹34,999</span></div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+    <div class="product-card reveal">
+      <span class="product-badge new">New</span>
+      <img src="assets/speaker.webp" alt="Speaker" class="product-img">
+      <h3>BassBoost XL</h3>
+      <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(198)</span></div>
+      <div><span class="price">₹7,999</span></div>
+      <button class="btn-add" onclick="handleAddToCart(this)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 7: SPECIAL OFFERS ===== -->
+<section class="offers">
+  <div class="section-title reveal">
+    <h2>Special Offers</h2>
+    <p>Exclusive deals just for you</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="offer-banner reveal">
+    <h2><i class="fas fa-gift"></i> Extra 10% Off on First Purchase</h2>
+    <p>Use code <strong style="color:#ffc107;">TECH10</strong> at checkout. Minimum order ₹2,999.</p>
+    <a href="signup.html" class="btn btn-primary" style="font-size:16px; padding:14px 40px;">Claim Offer</a>
+  </div>
+</section>
+
+<!-- ===== SECTION 8: TECH GADGETS ===== -->
+<section class="tech-gadgets">
+  <div class="section-title reveal">
+    <h2>Why Shop With Us?</h2>
+    <p>We make tech shopping simple</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="tech-grid">
+    <div class="tech-card reveal">
+      <span class="tech-icon"><i class="fas fa-truck"></i></span>
+      <h3>Free Delivery</h3>
+      <p>Free shipping on orders above ₹999. We deliver across India with speeds you can count on.</p>
+    </div>
+    <div class="tech-card reveal">
+      <span class="tech-icon"><i class="fas fa-shield-alt"></i></span>
+      <h3>Secure Payments</h3>
+      <p>100% secure transactions with encrypted checkout. Your privacy is our top priority.</p>
+    </div>
+    <div class="tech-card reveal">
+      <span class="tech-icon"><i class="fas fa-undo"></i></span>
+      <h3>Easy Returns</h3>
+      <p>30-day hassle-free return policy. Not happy? We'll make it right, no questions asked.</p>
+    </div>
+    <div class="tech-card reveal">
+      <span class="tech-icon"><i class="fas fa-headset"></i></span>
+      <h3>24/7 Support</h3>
+      <p>Round-the-clock customer service. We're always here to help with anything you need.</p>
+    </div>
+    <div class="tech-card reveal">
+      <span class="tech-icon"><i class="fas fa-award"></i></span>
+      <h3>Genuine Products</h3>
+      <p>100% authentic products with full manufacturer warranty. No replicas, no compromises.</p>
+    </div>
+    <div class="tech-card reveal">
+      <span class="tech-icon"><i class="fas fa-exchange-alt"></i></span>
+      <h3>Easy Exchange</h3>
+      <p>Trade in your old devices and save big on upgrades. Get the best value for your tech.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 9: TESTIMONIALS ===== -->
+<section class="testimonials">
+  <div class="section-title reveal">
+    <h2>What Our Customers Say</h2>
+    <p>Trusted by millions across India</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="testimonial-grid">
+    <div class="testimonial-card reveal">
+      <div class="testimonial-stars">
+        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+      </div>
+      <blockquote>"Amazing collection of electronics! The laptop I ordered arrived in 2 days and was perfectly packed. Will definitely shop again!"</blockquote>
+      <div class="testimonial-author">
+        <img src="assets/Rahul.webp" alt="Avatar">
+        <div>
+          <h4>Rahul Sharma</h4>
+          <p>Verified Buyer</p>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-stars">
+        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+      </div>
+      <blockquote>"Best prices on the market! I compared across all stores and TechStore had the best deals. The cashback offer was the cherry on top."</blockquote>
+      <div class="testimonial-author">
+        <img src="assets/Priya.webp" alt="Avatar">
+        <div>
+          <h4>Priya Patel</h4>
+          <p>Verified Buyer</p>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-stars">
+        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+      </div>
+      <blockquote>"Customer support is fantastic! I had an issue with my order and they resolved it within hours. Highly recommended for hassle-free shopping."</blockquote>
+      <div class="testimonial-author">
+        <img src="assets/Amit.webp" alt="Avatar">
+        <div>
+          <h4>Amit Verma</h4>
+          <p>Verified Buyer</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 10: NEWSLETTER ===== -->
+<section class="newsletter">
+  <h2 class="reveal">Stay in the Loop</h2>
+  <p class="reveal">Subscribe to get exclusive offers, new arrivals, and tech tips straight to your inbox.</p>
+  <form class="newsletter-form reveal">
+    <input type="email" placeholder="Enter your email address" required>
+    <button type="submit"><i class="fas fa-paper-plane"></i> Subscribe</button>
+  </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+      <img src="assets/logo (1).webp" alt="TechStore">
+    </div>
+    <p style="color:var(--gray);font-size:13px;text-align:center;margin:10px 0;">Powered by <strong>Stackly</strong> — your trusted electronics marketplace platform.</p>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Shop <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="products.html#laptops">Laptops</a></li>
+          <li><a href="products.html#smartphones">Smartphones</a></li>
+          <li><a href="products.html#audio">Audio</a></li>
+          <li><a href="products.html#televisions">Televisions</a></li>
+          <li><a href="products.html#wearables">Wearables</a></li>
+          <li><a href="products.html#gaming">Gaming</a></li>
+          <li><a href="products.html#smart-home">Smart Home</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Customer Service <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="support.html">Help Center</a></li>
+          <li><a href="support.html">Returns & Exchange</a></li>
+          <li><a href="support.html">Shipping Info</a></li>
+          <li><a href="support.html">Order Tracking</a></li>
+          <li><a href="support.html">FAQs</a></li>
+          <li><a href="support.html">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Company <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="404.html">Careers</a></li>
+          <li><a href="404.html">Press Kit</a></li>
+          <li><a href="404.html">Privacy Policy</a></li>
+          <li><a href="404.html">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Us <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Tech Park,<br>Bengaluru, India 560001</p>
+        <p style="margin-top:10px;"><i class="fas fa-phone"></i> 0427-234567</p>
+        <p style="margin-top:10px;"><i class="fas fa-envelope"></i> support@techstore.in</p>
+        <div class="social-links">
+          <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 TechStore. All rights reserved. | Designed with <i class="fas fa-heart" style="color:#e53935;"></i> for tech lovers
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

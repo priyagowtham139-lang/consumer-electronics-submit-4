@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - TechStore</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="preloader"><div class="loader-spinner"></div></div>
+<button class="back-to-top" onclick="scrollToTop()" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+
+<header>
+  <nav>
+    <a href="index.html" class="logo"><img src="assets/logo (1).webp" alt="TechStore" style="height:40px;width:auto;"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="deals.html">Deals</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li class="mobile-only"><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+      <li class="mobile-only"><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <a href="cart.html" style="color:var(--primary);font-weight:600;text-decoration:none;"><i class="fas fa-shopping-cart"></i> Cart</a>
+      <a href="login.html" class="btn btn-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+</header>
+
+<section class="page-header" style="padding:140px 20px;min-height:80vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:none;"><video autoplay muted loop playsinline style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;"><source src="assets/Hero%20background.mp4" type="video/mp4"></video><div style="position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(13,27,62,0.7),rgba(22,33,62,0.7));z-index:1;"></div><div style="position:relative;z-index:2;">  <h1><i class="fas fa-blog"></i> Tech Blog</h1>  <p>Latest tech news, reviews, and buying guides</p></div></section>
+
+<section style="padding:80px 20px;background:var(--white);">
+  <div class="section-title reveal">
+    <h2>Latest Articles</h2>
+    <div class="title-line"></div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px;">
+    <div class="tech-card reveal" style="text-align:left;padding:0;overflow:hidden;" onclick="location.href='404.html'">
+      <img src="assets/blog-image1.webp" style="width:100%;height:200px;object-fit:cover;">
+      <div style="padding:25px;">
+        <span style="font-size:12px;color:var(--primary);font-weight:600;text-transform:uppercase;">Gadgets</span>
+        <h3 style="font-size:20px;margin:10px 0;">Top 10 Laptops for 2026</h3>
+        <p style="color:var(--gray);font-size:14px;">Discover the best laptops for work, gaming, and creativity this year.</p>
+        <a href="404.html" style="color:var(--primary);font-weight:600;font-size:14px;">Read More →</a>
+      </div>
+    </div>
+    <div class="tech-card reveal" style="text-align:left;padding:0;overflow:hidden;" onclick="location.href='404.html'">
+      <img src="assets/blog-image2.webp" style="width:100%;height:200px;object-fit:cover;">
+      <div style="padding:25px;">
+        <span style="font-size:12px;color:var(--primary);font-weight:600;text-transform:uppercase;">Reviews</span>
+        <h3 style="font-size:20px;margin:10px 0;">PixelPro X15 Review</h3>
+        <p style="color:var(--gray);font-size:14px;">Our in-depth review of the most anticipated smartphone of 2026.</p>
+        <a href="404.html" style="color:var(--primary);font-weight:600;font-size:14px;">Read More →</a>
+      </div>
+    </div>
+    <div class="tech-card reveal" style="text-align:left;padding:0;overflow:hidden;" onclick="location.href='404.html'">
+      <img src="assets/blog-image-3.webp" style="width:100%;height:200px;object-fit:cover;">
+      <div style="padding:25px;">
+        <span style="font-size:12px;color:var(--primary);font-weight:600;text-transform:uppercase;">Guides</span>
+        <h3 style="font-size:20px;margin:10px 0;">Smart Home Setup Guide</h3>
+        <p style="color:var(--gray);font-size:14px;">Everything you need to build the perfect smart home ecosystem.</p>
+        <a href="404.html" style="color:var(--primary);font-weight:600;font-size:14px;">Read More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:80px 20px;background:var(--light);">
+  <div class="section-title reveal">
+    <h2>Categories</h2>
+    <div class="title-line"></div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;">
+    <div class="tech-card reveal" style="text-align:center;cursor:pointer;" onclick="location.href='404.html'">
+      <span class="tech-icon"><i class="fas fa-laptop"></i></span>
+      <h3>Gadgets</h3>
+      <p style="color:var(--gray);font-size:14px;">12 Articles</p>
+    </div>
+    <div class="tech-card reveal" style="text-align:center;cursor:pointer;" onclick="location.href='404.html'">
+      <span class="tech-icon"><i class="fas fa-star"></i></span>
+      <h3>Reviews</h3>
+      <p style="color:var(--gray);font-size:14px;">8 Articles</p>
+    </div>
+    <div class="tech-card reveal" style="text-align:center;cursor:pointer;" onclick="location.href='404.html'">
+      <span class="tech-icon"><i class="fas fa-book"></i></span>
+      <h3>Guides</h3>
+      <p style="color:var(--gray);font-size:14px;">15 Articles</p>
+    </div>
+    <div class="tech-card reveal" style="text-align:center;cursor:pointer;" onclick="location.href='404.html'">
+      <span class="tech-icon"><i class="fas fa-newspaper"></i></span>
+      <h3>Tech News</h3>
+      <p style="color:var(--gray);font-size:14px;">20 Articles</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding:80px 20px;background:var(--white);">
+  <div class="section-title reveal">
+    <h2>Popular Posts</h2>
+    <div class="title-line"></div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px;">
+    <div class="tech-card reveal" style="text-align:left;padding:0;overflow:hidden;" onclick="location.href='404.html'">
+      <img src="assets/camera.webp" style="width:100%;height:200px;object-fit:cover;">
+      <div style="padding:25px;">
+        <span style="font-size:12px;color:var(--primary);font-weight:600;text-transform:uppercase;">Gadgets</span>
+        <h3 style="font-size:20px;margin:10px 0;">Best Cameras for Beginners</h3>
+        <p style="color:var(--gray);font-size:14px;">A complete guide to choosing your first DSLR or mirrorless camera.</p>
+        <a href="404.html" style="color:var(--primary);font-weight:600;font-size:14px;">Read More →</a>
+      </div>
+    </div>
+    <div class="tech-card reveal" style="text-align:left;padding:0;overflow:hidden;" onclick="location.href='404.html'">
+      <img src="assets/smart_watch.webp" style="width:100%;height:200px;object-fit:cover;">
+      <div style="padding:25px;">
+        <span style="font-size:12px;color:var(--primary);font-weight:600;text-transform:uppercase;">Reviews</span>
+        <h3 style="font-size:20px;margin:10px 0;">Smart Watch Comparison</h3>
+        <p style="color:var(--gray);font-size:14px;">We compare the top smart watches of 2026 to help you pick the right one.</p>
+        <a href="404.html" style="color:var(--primary);font-weight:600;font-size:14px;">Read More →</a>
+      </div>
+    </div>
+    <div class="tech-card reveal" style="text-align:left;padding:0;overflow:hidden;" onclick="location.href='404.html'">
+      <img src="assets/speaker.webp" style="width:100%;height:200px;object-fit:cover;">
+      <div style="padding:25px;">
+        <span style="font-size:12px;color:var(--primary);font-weight:600;text-transform:uppercase;">Guides</span>
+        <h3 style="font-size:20px;margin:10px 0;">Ultimate Audio Setup</h3>
+        <p style="color:var(--gray);font-size:14px;">How to build the perfect home audio system for any budget.</p>
+        <a href="404.html" style="color:var(--primary);font-weight:600;font-size:14px;">Read More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+      <img src="assets/logo (1).webp" alt="TechStore">
+    </div>
+    <p style="color:var(--gray);font-size:13px;text-align:center;margin:10px 0;">Powered by <strong>Stackly</strong> — your trusted electronics marketplace platform.</p>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Shop <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="products.html#laptops">Laptops</a></li>
+          <li><a href="products.html#smartphones">Smartphones</a></li>
+          <li><a href="products.html#audio">Audio</a></li>
+          <li><a href="products.html#televisions">Televisions</a></li>
+          <li><a href="products.html#wearables">Wearables</a></li>
+          <li><a href="products.html#gaming">Gaming</a></li>
+          <li><a href="products.html#smart-home">Smart Home</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Customer Service <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="support.html">Help Center</a></li>
+          <li><a href="support.html">Returns & Exchange</a></li>
+          <li><a href="support.html">Shipping Info</a></li>
+          <li><a href="support.html">Order Tracking</a></li>
+          <li><a href="support.html">FAQs</a></li>
+          <li><a href="support.html">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Company <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="404.html">Careers</a></li>
+          <li><a href="404.html">Press Kit</a></li>
+          <li><a href="404.html">Privacy Policy</a></li>
+          <li><a href="404.html">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Us <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Tech Park,<br>Bengaluru, India 560001</p>
+        <p style="margin-top:10px;"><i class="fas fa-phone"></i> 0427-234567</p>
+        <p style="margin-top:10px;"><i class="fas fa-envelope"></i> support@techstore.in</p>
+        <div class="social-links">
+          <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">    &copy; 2026 TechStore. All rights reserved.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

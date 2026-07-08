@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - TechStore</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="preloader"><div class="loader-spinner"></div></div>
+<button class="back-to-top" onclick="scrollToTop()" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+
+
+<header class="dash-header">
+  <nav>
+    <a href="index.html" class="logo"><img src="assets/logo (1).webp" alt="TechStore" style="height:40px;width:auto;"></a>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+</header>
+
+<section class="dashboard" style="padding-top:0;">
+  <div class="dashboard-grid">
+    <aside class="dash-sidebar">
+      <div class="dash-user">
+        <div class="dash-avatar">A</div>
+        <h3>Admin User</h3>
+        <p>admin@techstore.in</p>
+      </div>
+      <ul class="dash-nav">
+        <li><a href="#" data-tab="dashboard" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+        <li><a href="#" data-tab="products"><i class="fas fa-boxes"></i> Products</a></li>
+        <li><a href="#" data-tab="orders"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+        <li><a href="#" data-tab="users"><i class="fas fa-users"></i> Users</a></li>
+        <li><a href="#" data-tab="analytics"><i class="fas fa-chart-bar"></i> Analytics</a></li>
+        <li><a href="#" data-tab="settings"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <a href="login.html" id="logoutBtn" class="dash-logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </aside>
+    <main class="dash-main">
+
+      <!-- ===== DASHBOARD TAB ===== -->
+      <div class="dash-tab active" id="tab-dashboard">
+        <div class="dash-header">
+          <h2><i class="fas fa-tachometer-alt" style="color:var(--primary);"></i> Admin Dashboard</h2>
+          <p>Comprehensive store overview — monitor sales, orders, inventory, and key performance indicators at a glance.</p>
+        </div>
+        <div class="dash-stats">
+          <div class="dash-stat"><h4>1,247</h4><p>Total Products</p></div>
+          <div class="dash-stat"><h4>3,892</h4><p>Orders (MTD)</p></div>
+          <div class="dash-stat"><h4>2,15,678</h4><p>Registered Users</p></div>
+          <div class="dash-stat"><h4>₹4.2Cr</h4><p>Revenue (MTD)</p></div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:25px;">
+          <div style="flex:1;min-width:130px;background:var(--light);border-radius:var(--radius-sm);padding:14px;text-align:center;border-left:4px solid var(--accent);"><h4 style="font-size:20px;font-weight:800;color:var(--accent);">1,892</h4><p style="font-size:12px;color:var(--gray);">Delivered</p><span style="font-size:11px;color:var(--accent);"><i class="fas fa-arrow-up"></i> 8%</span></div>
+          <div style="flex:1;min-width:130px;background:var(--light);border-radius:var(--radius-sm);padding:14px;text-align:center;border-left:4px solid var(--primary);"><h4 style="font-size:20px;font-weight:800;color:var(--primary);">1,247</h4><p style="font-size:12px;color:var(--gray);">Shipped</p><span style="font-size:11px;color:var(--primary);"><i class="fas fa-arrow-up"></i> 5%</span></div>
+          <div style="flex:1;min-width:130px;background:var(--light);border-radius:var(--radius-sm);padding:14px;text-align:center;border-left:4px solid var(--secondary);;"><h4 style="font-size:20px;font-weight:800;color:var(--secondary);">753</h4><p style="font-size:12px;color:var(--gray);">Pending</p><span style="font-size:11px;color:var(--secondary);"><i class="fas fa-clock"></i> 12 avg hrs</span></div>
+          <div style="flex:1;min-width:130px;background:var(--light);border-radius:var(--radius-sm);padding:14px;text-align:center;border-left:4px solid #e53935;"><h4 style="font-size:20px;font-weight:800;color:#e53935;">32</h4><p style="font-size:12px;color:var(--gray);">Cancelled</p><span style="font-size:11px;color:#e53935;"><i class="fas fa-arrow-down"></i> 2%</span></div>
+          <div style="flex:1;min-width:130px;background:var(--light);border-radius:var(--radius-sm);padding:14px;text-align:center;border-left:4px solid #8e44ad;"><h4 style="font-size:20px;font-weight:800;color:#8e44ad;">₹2,450</h4><p style="font-size:12px;color:var(--gray);">Avg Order Value</p><span style="font-size:11px;color:#8e44ad;"><i class="fas fa-chart-line"></i> Healthy</span></div>
+        </div>
+        <div style="display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-bottom:25px;">
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:15px;margin-bottom:12px;"><i class="fas fa-chart-bar" style="color:var(--primary);"></i> Revenue Overview</h4>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
+              <div><p style="font-size:11px;color:var(--gray);">Today</p><p style="font-size:18px;font-weight:800;color:var(--dark);">₹8.2L</p><span style="font-size:11px;color:var(--accent);">+15%</span></div>
+              <div><p style="font-size:11px;color:var(--gray);">This Week</p><p style="font-size:18px;font-weight:800;color:var(--dark);">₹42.5L</p><span style="font-size:11px;color:var(--accent);">+12%</span></div>
+              <div><p style="font-size:11px;color:var(--gray);">This Month</p><p style="font-size:18px;font-weight:800;color:var(--dark);">₹4.2Cr</p><span style="font-size:11px;color:var(--accent);">+8%</span></div>
+            </div>
+            <div style="margin-top:15px;height:80px;display:flex;align-items:flex-end;gap:6px;">
+              <div style="flex:1;height:40px;background:var(--primary);border-radius:4px 4px 0 0;opacity:0.5;"></div>
+              <div style="flex:1;height:55px;background:var(--primary);border-radius:4px 4px 0 0;opacity:0.6;"></div>
+              <div style="flex:1;height:35px;background:var(--primary);border-radius:4px 4px 0 0;opacity:0.5;"></div>
+              <div style="flex:1;height:65px;background:var(--primary);border-radius:4px 4px 0 0;opacity:0.7;"></div>
+              <div style="flex:1;height:50px;background:var(--primary);border-radius:4px 4px 0 0;opacity:0.6;"></div>
+              <div style="flex:1;height:70px;background:var(--primary);border-radius:4px 4px 0 0;opacity:0.8;"></div>
+              <div style="flex:1;height:45px;background:var(--primary);border-radius:4px 4px 0 0;opacity:0.5;"></div>
+              <div style="flex:1;height:60px;background:var(--accent);border-radius:4px 4px 0 0;opacity:0.9;"></div>
+            </div>
+          </div>
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:15px;margin-bottom:12px;"><i class="fas fa-tasks" style="color:var(--secondary);"></i> Pending Tasks</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.04);"><span style="width:6px;height:6px;border-radius:50%;background:var(--secondary);flex-shrink:0;"></span><span style="font-size:13px;">12 new product reviews pending approval</span></div>
+              <div style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.04);"><span style="width:6px;height:6px;border-radius:50%;background:#e53935;flex-shrink:0;"></span><span style="font-size:13px;">5 return requests need processing</span></div>
+              <div style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.04);"><span style="width:6px;height:6px;border-radius:50%;background:var(--primary);flex-shrink:0;"></span><span style="font-size:13px;">Inventory alert: 3 products low in stock</span></div>
+              <div style="display:flex;align-items:center;gap:10px;padding:6px 0;"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0;"></span><span style="font-size:13px;">Weekly sales report ready for review</span></div>
+            </div>
+            <a href="404.html" style="display:inline-block;margin-top:12px;font-size:13px;color:var(--primary);text-decoration:none;">View all tasks <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px;">
+          <div>
+            <h3 style="margin-bottom:12px;font-size:16px;">Recent Orders</h3>
+            <div style="overflow-x:auto;">
+              <table>
+                <thead>
+                  <tr><th>Order ID</th><th>Customer</th><th>Amount</th><th>Status</th><th></th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>#TECH-1001</td><td>rahul@gmail.com</td><td>₹89,999</td><td><span class="status-badge delivered">Delivered</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">View</a></td></tr>
+                  <tr><td>#TECH-1002</td><td>priya@gmail.com</td><td>₹4,999</td><td><span class="status-badge shipped">Shipped</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">View</a></td></tr>
+                  <tr><td>#TECH-1003</td><td>amit@gmail.com</td><td>₹12,999</td><td><span class="status-badge pending">Pending</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">View</a></td></tr>
+                  <tr><td>#TECH-1004</td><td>neha@gmail.com</td><td>₹59,999</td><td><span class="status-badge shipped">Shipped</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">View</a></td></tr>
+                  <tr><td>#TECH-1005</td><td>vikram@gmail.com</td><td>₹7,999</td><td><span class="status-badge pending">Pending</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">View</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin-bottom:12px;font-size:16px;">Top Selling Products</h3>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:center;gap:12px;padding:8px;background:var(--light);border-radius:var(--radius-sm);"><span style="width:24px;height:24px;border-radius:4px;background:var(--primary);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;">1</span><div style="flex:1;"><p style="font-size:14px;font-weight:600;">UltraBook Pro 16</p><p style="font-size:11px;color:var(--gray);">342 units sold this month</p></div><span style="font-size:14px;font-weight:700;color:var(--accent);">+12%</span></div>
+              <div style="display:flex;align-items:center;gap:12px;padding:8px;background:var(--light);border-radius:var(--radius-sm);"><span style="width:24px;height:24px;border-radius:4px;background:var(--light);color:var(--dark);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;border:1px solid var(--light-gray);">2</span><div style="flex:1;"><p style="font-size:14px;font-weight:600;">PixelPro X15</p><p style="font-size:11px;color:var(--gray);">287 units sold this month</p></div><span style="font-size:14px;font-weight:700;color:var(--accent);">+8%</span></div>
+              <div style="display:flex;align-items:center;gap:12px;padding:8px;background:var(--light);border-radius:var(--radius-sm);"><span style="width:24px;height:24px;border-radius:4px;background:var(--light);color:var(--dark);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;border:1px solid var(--light-gray);">3</span><div style="flex:1;"><p style="font-size:14px;font-weight:600;">SoundMax Wireless</p><p style="font-size:11px;color:var(--gray);">198 units sold this month</p></div><span style="font-size:14px;font-weight:700;color:var(--secondary);">+5%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PRODUCTS TAB ===== -->
+      <div class="dash-tab" id="tab-products" style="display:none;">
+        <div class="dash-header">
+          <h2><i class="fas fa-boxes" style="color:var(--primary);"></i> Product Management</h2>
+          <p>Comprehensive product catalog — add, edit, manage inventory, and monitor stock levels.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;">
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--primary);">1,247</h4><p style="font-size:11px;color:var(--gray);">Total Products</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--accent);">1,198</h4><p style="font-size:11px;color:var(--gray);">Active</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--secondary);">36</h4><p style="font-size:11px;color:var(--gray);">Drafts</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:#e53935;">13</h4><p style="font-size:11px;color:var(--gray);">Out of Stock</p></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:20px;">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <input type="text" placeholder="Search by name, SKU or category..." style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;flex:1;max-width:320px;">
+            <select style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;"><option>All Categories</option><option>Laptops</option><option>Smartphones</option><option>Audio</option><option>Televisions</option><option>Wearables</option><option>Gaming</option></select>
+            <select style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;"><option>All Status</option><option>Active</option><option>Draft</option><option>Archived</option></select>
+          </div>
+          <a href="404.html" class="btn btn-primary" style="padding:10px 24px;"><i class="fas fa-plus"></i> Add Product</a>
+        </div>
+        <div class="admin-prod-grid">
+          <div class="admin-prod-card">
+            <img src="assets/laptop.webp" class="admin-prod-img" alt="UltraBook Pro 16">
+            <div class="admin-prod-body">
+              <div class="admin-prod-top">
+                <strong class="admin-prod-name">UltraBook Pro 16</strong>
+                <span class="status-badge delivered" style="background:rgba(0,200,83,0.1);color:var(--accent);font-size:11px;padding:2px 10px;white-space:nowrap;">Active</span>
+              </div>
+              <div class="admin-prod-meta"><span>SKU: TECH-LP-001</span><span class="sep">·</span><span>Laptops</span><span class="sep">·</span><span>Added Jun 1, 2026</span></div>
+              <div class="admin-prod-details">
+                <span class="admin-prod-price">₹89,999</span>
+                <span class="admin-prod-stat"><i class="fas fa-boxes"></i> 45 in stock</span>
+                <span class="admin-prod-stat"><i class="fas fa-chart-line"></i> 342 sold</span>
+              </div>
+              <div class="admin-prod-actions">
+                <a href="404.html" class="btn btn-login" style="padding:3px 12px;font-size:12px;"><i class="fas fa-edit"></i> Edit</a>
+                <a href="404.html" style="padding:3px 12px;font-size:12px;color:#e53935;text-decoration:none;"><i class="fas fa-trash"></i> Delete</a>
+              </div>
+            </div>
+          </div>
+          <div class="admin-prod-card">
+            <img src="assets/mobile.webp" class="admin-prod-img" alt="PixelPro X15">
+            <div class="admin-prod-body">
+              <div class="admin-prod-top">
+                <strong class="admin-prod-name">PixelPro X15</strong>
+                <span class="status-badge delivered" style="background:rgba(0,200,83,0.1);color:var(--accent);font-size:11px;padding:2px 10px;white-space:nowrap;">Active</span>
+              </div>
+              <div class="admin-prod-meta"><span>SKU: TECH-PX-002</span><span class="sep">·</span><span>Smartphones</span><span class="sep">·</span><span>Added May 15, 2026</span></div>
+              <div class="admin-prod-details">
+                <span class="admin-prod-price">₹59,999</span>
+                <span class="admin-prod-stat"><i class="fas fa-boxes"></i> 120 in stock</span>
+                <span class="admin-prod-stat"><i class="fas fa-chart-line"></i> 287 sold</span>
+              </div>
+              <div class="admin-prod-actions">
+                <a href="404.html" class="btn btn-login" style="padding:3px 12px;font-size:12px;"><i class="fas fa-edit"></i> Edit</a>
+                <a href="404.html" style="padding:3px 12px;font-size:12px;color:#e53935;text-decoration:none;"><i class="fas fa-trash"></i> Delete</a>
+              </div>
+            </div>
+          </div>
+          <div class="admin-prod-card">
+            <img src="assets/headphones.webp" class="admin-prod-img" alt="SoundMax Wireless">
+            <div class="admin-prod-body">
+              <div class="admin-prod-top">
+                <strong class="admin-prod-name">SoundMax Wireless</strong>
+                <span class="status-badge delivered" style="background:rgba(0,200,83,0.1);color:var(--accent);font-size:11px;padding:2px 10px;white-space:nowrap;">Active</span>
+              </div>
+              <div class="admin-prod-meta"><span>SKU: TECH-SM-003</span><span class="sep">·</span><span>Audio</span><span class="sep">·</span><span>Added Apr 20, 2026</span></div>
+              <div class="admin-prod-details">
+                <span class="admin-prod-price">₹4,999</span>
+                <span class="admin-prod-stat"><i class="fas fa-boxes"></i> 200 in stock</span>
+                <span class="admin-prod-stat"><i class="fas fa-chart-line"></i> 198 sold</span>
+              </div>
+              <div class="admin-prod-actions">
+                <a href="404.html" class="btn btn-login" style="padding:3px 12px;font-size:12px;"><i class="fas fa-edit"></i> Edit</a>
+                <a href="404.html" style="padding:3px 12px;font-size:12px;color:#e53935;text-decoration:none;"><i class="fas fa-trash"></i> Delete</a>
+              </div>
+            </div>
+          </div>
+          <div class="admin-prod-card">
+            <img src="assets/TV1.webp" class="admin-prod-img" alt="SmartView 4K 55">
+            <div class="admin-prod-body">
+              <div class="admin-prod-top">
+                <strong class="admin-prod-name">SmartView 4K 55</strong>
+                <span class="status-badge shipped" style="background:rgba(255,111,0,0.1);color:var(--secondary);font-size:11px;padding:2px 10px;white-space:nowrap;">Low Stock</span>
+              </div>
+              <div class="admin-prod-meta"><span>SKU: TECH-TV-004</span><span class="sep">·</span><span>Televisions</span><span class="sep">·</span><span>Added Mar 10, 2026</span></div>
+              <div class="admin-prod-details">
+                <span class="admin-prod-price">₹49,999</span>
+                <span class="admin-prod-stat"><i class="fas fa-boxes"></i> 8 in stock</span>
+                <span class="admin-prod-stat"><i class="fas fa-chart-line"></i> 156 sold</span>
+              </div>
+              <div class="admin-prod-actions">
+                <a href="404.html" class="btn btn-login" style="padding:3px 12px;font-size:12px;"><i class="fas fa-edit"></i> Edit</a>
+                <a href="404.html" style="padding:3px 12px;font-size:12px;color:#e53935;text-decoration:none;"><i class="fas fa-trash"></i> Delete</a>
+              </div>
+            </div>
+          </div>
+          <div class="admin-prod-card">
+            <img src="assets/watch.webp" class="admin-prod-img" alt="Chronos Ultra Watch">
+            <div class="admin-prod-body">
+              <div class="admin-prod-top">
+                <strong class="admin-prod-name">Chronos Ultra Watch</strong>
+                <span class="status-badge pending" style="background:rgba(255,111,0,0.1);color:var(--secondary);font-size:11px;padding:2px 10px;white-space:nowrap;">Draft</span>
+              </div>
+              <div class="admin-prod-meta"><span>SKU: TECH-CW-005</span><span class="sep">·</span><span>Wearables</span><span class="sep">·</span><span>Added Jun 25, 2026</span></div>
+              <div class="admin-prod-details">
+                <span class="admin-prod-price">₹19,999</span>
+                <span class="admin-prod-stat"><i class="fas fa-boxes"></i> 78 in stock</span>
+                <span class="admin-prod-stat"><i class="fas fa-chart-line"></i> 45 sold</span>
+              </div>
+              <div class="admin-prod-actions">
+                <a href="404.html" class="btn btn-login" style="padding:3px 12px;font-size:12px;"><i class="fas fa-edit"></i> Edit</a>
+                <a href="404.html" style="padding:3px 12px;font-size:12px;color:#e53935;text-decoration:none;"><i class="fas fa-trash"></i> Delete</a>
+              </div>
+            </div>
+          </div>
+          <div class="admin-prod-card">
+            <img src="assets/game1 (2).webp" class="admin-prod-img" alt="PhantomX Gaming Chair">
+            <div class="admin-prod-body">
+              <div class="admin-prod-top">
+                <strong class="admin-prod-name">PhantomX Gaming Chair</strong>
+                <span class="status-badge cancelled" style="background:rgba(229,57,53,0.1);color:#e53935;font-size:11px;padding:2px 10px;white-space:nowrap;">Out of Stock</span>
+              </div>
+              <div class="admin-prod-meta"><span>SKU: TECH-GC-006</span><span class="sep">·</span><span>Gaming</span><span class="sep">·</span><span>Added Feb 5, 2026</span></div>
+              <div class="admin-prod-details">
+                <span class="admin-prod-price">₹34,999</span>
+                <span class="admin-prod-stat"><i class="fas fa-boxes"></i> 0 in stock</span>
+                <span class="admin-prod-stat"><i class="fas fa-chart-line"></i> 89 sold</span>
+              </div>
+              <div class="admin-prod-actions">
+                <a href="404.html" class="btn btn-login" style="padding:3px 12px;font-size:12px;"><i class="fas fa-edit"></i> Edit</a>
+                <a href="404.html" style="padding:3px 12px;font-size:12px;color:#e53935;text-decoration:none;"><i class="fas fa-trash"></i> Delete</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== ORDERS TAB ===== -->
+      <div class="dash-tab" id="tab-orders" style="display:none;">
+        <div class="dash-header">
+          <h2><i class="fas fa-shopping-cart" style="color:var(--primary);"></i> Order Management</h2>
+          <p>Full order lifecycle management — track, process, invoice, and manage shipments for all customer orders.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;">
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--primary);">3,892</h4><p style="font-size:11px;color:var(--gray);">Total (MTD)</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--accent);">1,892</h4><p style="font-size:11px;color:var(--gray);">Delivered</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--primary);">1,247</h4><p style="font-size:11px;color:var(--gray);">Shipped</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--secondary);">753</h4><p style="font-size:11px;color:var(--gray);">Processing</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:#e53935;">32</h4><p style="font-size:11px;color:var(--gray);">Cancelled</p></div>
+        </div>
+        <div style="display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;">
+          <select style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;">
+            <option>All Status</option>
+            <option>Delivered</option>
+            <option>Shipped</option>
+            <option>Processing</option>
+            <option>Cancelled</option>
+          </select>
+          <select style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;">
+            <option>All Payment Methods</option>
+            <option>UPI</option>
+            <option>Credit Card</option>
+            <option>Net Banking</option>
+            <option>COD</option>
+          </select>
+          <input type="text" placeholder="Search by order ID, email or phone..." style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;flex:1;max-width:400px;">
+          <a href="404.html" class="btn btn-primary" style="padding:10px 24px;"><i class="fas fa-download"></i> Export</a>
+        </div>
+        <div style="overflow-x:auto;">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Date</th>
+                <th>Customer</th>
+                <th>Items</th>
+                <th>Payment</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>#TECH-1001</strong></td><td>Jun 28, 2026</td><td>rahul@gmail.com<br><span style="font-size:10px;color:var(--gray);">+91 98765 43210</span></td><td>UltraBook Pro 16 (×1)</td><td>UPI</td><td>₹89,999</td><td><span class="status-badge delivered">Delivered</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Invoice</a></td></tr>
+              <tr><td><strong>#TECH-1002</strong></td><td>Jul 1, 2026</td><td>priya@gmail.com<br><span style="font-size:10px;color:var(--gray);">+91 98765 43211</span></td><td>SoundMax Wireless (×2)</td><td>Credit Card</td><td>₹9,998</td><td><span class="status-badge shipped">Shipped</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Track</a></td></tr>
+              <tr><td><strong>#TECH-1003</strong></td><td>Jul 3, 2026</td><td>amit@gmail.com<br><span style="font-size:10px;color:var(--gray);">+91 98765 43212</span></td><td>FitTrack Pro 2 (×1)</td><td>COD</td><td>₹12,999</td><td><span class="status-badge pending">Pending</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Process</a></td></tr>
+              <tr><td><strong>#TECH-1004</strong></td><td>Jul 5, 2026</td><td>neha@gmail.com<br><span style="font-size:10px;color:var(--gray);">+91 98765 43213</span></td><td>PixelPro X15 (×1)<br><span style="font-size:10px;color:var(--gray);">+ SmartView 4K 55 (×1)</span></td><td>Net Banking</td><td>₹1,09,998</td><td><span class="status-badge delivered">Delivered</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Invoice</a></td></tr>
+              <tr><td><strong>#TECH-1005</strong></td><td>Jul 6, 2026</td><td>vikram@gmail.com<br><span style="font-size:10px;color:var(--gray);">+91 98765 43214</span></td><td>SmartHub AI Speaker (×1)</td><td>UPI</td><td>₹7,999</td><td><span class="status-badge pending">Pending</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Process</a></td></tr>
+              <tr><td><strong>#TECH-1006</strong></td><td>Jul 6, 2026</td><td>sunita@gmail.com<br><span style="font-size:10px;color:var(--gray);">+91 98765 43215</span></td><td>Chronos Ultra Watch (×1)</td><td>Credit Card</td><td>₹19,999</td><td><span class="status-badge shipped">Shipped</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Track</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ===== USERS TAB ===== -->
+      <div class="dash-tab" id="tab-users" style="display:none;">
+        <div class="dash-header">
+          <h2><i class="fas fa-users" style="color:var(--primary);"></i> User Management</h2>
+          <p>Complete user directory — manage accounts, roles, permissions, and monitor user activity.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;">
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--primary);">2,15,678</h4><p style="font-size:11px;color:var(--gray);">Total Users</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--accent);">2,12,456</h4><p style="font-size:11px;color:var(--gray);">Active</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:var(--secondary);;">3,145</h4><p style="font-size:11px;color:var(--gray);">New (MTD)</p></div>
+          <div style="flex:1;min-width:120px;background:var(--light);border-radius:var(--radius-sm);padding:12px;text-align:center;"><h4 style="font-size:20px;font-weight:800;color:#e53935;">77</h4><p style="font-size:11px;color:var(--gray);">Suspended</p></div>
+        </div>
+        <div style="display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;">
+          <input type="text" placeholder="Search by name, email, or phone..." style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;flex:1;max-width:350px;">
+          <select style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;"><option>All Roles</option><option>Admin</option><option>User</option><option>Moderator</option></select>
+          <select style="padding:10px 16px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;"><option>All Status</option><option>Active</option><option>Suspended</option><option>Inactive</option></select>
+          <a href="404.html" class="btn btn-primary" style="padding:10px 24px;"><i class="fas fa-user-plus"></i> Add User</a>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Orders</th>
+                <th>Total Spent</th>
+                <th>Joined</th>
+                <th>Last Active</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Rahul Sharma</strong></td><td>rahul@gmail.com</td><td>+91 98765 43210</td><td>3</td><td>₹1,07,997</td><td>Jul 1, 2026</td><td><span style="font-size:11px;color:var(--accent);">Today</span></td><td><span class="role-badge user">User</span></td><td><span style="color:var(--accent);font-size:12px;"><i class="fas fa-circle"></i> Active</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Edit</a></td></tr>
+              <tr><td><strong>Priya Patel</strong></td><td>priya@gmail.com</td><td>+91 98765 43211</td><td>5</td><td>₹1,89,995</td><td>Jun 28, 2026</td><td><span style="font-size:11px;color:var(--gray);">Yesterday</span></td><td><span class="role-badge user">User</span></td><td><span style="color:var(--accent);font-size:12px;"><i class="fas fa-circle"></i> Active</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Edit</a></td></tr>
+              <tr><td><strong>Admin User</strong></td><td>admin@techstore.in</td><td>+91 1800 0427</td><td>—</td><td>—</td><td>Jan 1, 2026</td><td><span style="font-size:11px;color:var(--accent);">Today</span></td><td><span class="role-badge admin">Admin</span></td><td><span style="color:var(--accent);font-size:12px;"><i class="fas fa-circle"></i> Active</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Edit</a></td></tr>
+              <tr><td><strong>Amit Verma</strong></td><td>amit@gmail.com</td><td>+91 98765 43212</td><td>2</td><td>₹97,998</td><td>Jun 15, 2026</td><td><span style="font-size:11px;color:var(--gray);">3 days ago</span></td><td><span class="role-badge user">User</span></td><td><span style="color:var(--accent);font-size:12px;"><i class="fas fa-circle"></i> Active</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Edit</a></td></tr>
+              <tr><td><strong>Neha Singh</strong></td><td>neha@gmail.com</td><td>+91 98765 43213</td><td>1</td><td>₹59,999</td><td>Jul 5, 2026</td><td><span style="font-size:11px;color:var(--accent);">Today</span></td><td><span class="role-badge user">User</span></td><td><span style="color:var(--accent);font-size:12px;"><i class="fas fa-circle"></i> Active</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Edit</a></td></tr>
+              <tr><td><strong>Vikram Joshi</strong></td><td>vikram@gmail.com</td><td>+91 98765 43214</td><td>0</td><td>₹0</td><td>Jul 6, 2026</td><td><span style="font-size:11px;color:var(--gray);">1 hour ago</span></td><td><span class="role-badge user">User</span></td><td><span style="color:var(--secondary);font-size:12px;"><i class="fas fa-circle"></i> Inactive</span></td><td><a href="404.html" class="btn btn-login" style="padding:3px 10px;font-size:11px;">Edit</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ===== ANALYTICS TAB ===== -->
+      <div class="dash-tab" id="tab-analytics" style="display:none;">
+        <div class="dash-header">
+          <h2><i class="fas fa-chart-line" style="color:var(--primary);"></i> Analytics & Insights</h2>
+          <p>Data-driven performance metrics — track revenue, traffic, conversion, and growth trends across all channels.</p>
+        </div>
+        <div class="dash-stats">
+          <div class="dash-stat"><h4>₹4.2Cr</h4><p>Revenue (MTD)</p></div>
+          <div class="dash-stat"><h4>1,247</h4><p>Products Sold</p></div>
+          <div class="dash-stat"><h4>18.5%</h4><p>Conversion Rate</p></div>
+          <div class="dash-stat"><h4>3.2K</h4><p>Daily Visitors</p></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:25px;">
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:14px;margin-bottom:10px;"><i class="fas fa-calendar" style="color:var(--primary);"></i> This Week</h4>
+            <p style="font-size:26px;font-weight:800;color:var(--primary);">₹28.5L</p>
+            <div style="display:flex;align-items:center;gap:8px;margin-top:4px;"><span style="font-size:12px;color:var(--accent);"><i class="fas fa-arrow-up"></i> +12%</span><span style="font-size:11px;color:var(--gray);">vs last week</span></div>
+          </div>
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:14px;margin-bottom:10px;"><i class="fas fa-shopping-bag" style="color:var(--secondary);"></i> Top Category</h4>
+            <p style="font-size:22px;font-weight:800;color:var(--secondary);">Smartphones</p>
+            <div style="display:flex;align-items:center;gap:8px;margin-top:4px;"><span style="font-size:12px;color:var(--gray);">34% of total sales</span></div>
+          </div>
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:14px;margin-bottom:10px;"><i class="fas fa-users" style="color:var(--accent);"></i> New Users</h4>
+            <p style="font-size:26px;font-weight:800;color:var(--accent);">847</p>
+            <div style="display:flex;align-items:center;gap:8px;margin-top:4px;"><span style="font-size:12px;color:var(--accent);"><i class="fas fa-arrow-up"></i> +18%</span><span style="font-size:11px;color:var(--gray);">this month</span></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:25px;">
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:15px;margin-bottom:12px;"><i class="fas fa-tag" style="color:var(--primary);"></i> Sales by Category</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;"><span>Smartphones</span><span style="font-weight:600;">34%</span></div><div style="height:6px;background:rgba(0,0,0,0.06);border-radius:4px;overflow:hidden;"><div style="width:34%;height:100%;background:var(--primary);border-radius:4px;"></div></div></div>
+              <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;"><span>Laptops</span><span style="font-weight:600;">28%</span></div><div style="height:6px;background:rgba(0,0,0,0.06);border-radius:4px;overflow:hidden;"><div style="width:28%;height:100%;background:var(--secondary);border-radius:4px;"></div></div></div>
+              <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;"><span>Audio</span><span style="font-weight:600;">18%</span></div><div style="height:6px;background:rgba(0,0,0,0.06);border-radius:4px;overflow:hidden;"><div style="width:18%;height:100%;background:var(--accent);border-radius:4px;"></div></div></div>
+              <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;"><span>Televisions</span><span style="font-weight:600;">12%</span></div><div style="height:6px;background:rgba(0,0,0,0.06);border-radius:4px;overflow:hidden;"><div style="width:12%;height:100%;background:#8e44ad;border-radius:4px;"></div></div></div>
+              <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;"><span>Wearables & Other</span><span style="font-weight:600;">8%</span></div><div style="height:6px;background:rgba(0,0,0,0.06);border-radius:4px;overflow:hidden;"><div style="width:8%;height:100%;background:#e53935;border-radius:4px;"></div></div></div>
+            </div>
+          </div>
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:15px;margin-bottom:12px;"><i class="fas fa-globe" style="color:var(--secondary);"></i> Traffic Overview</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.04);"><span style="font-size:13px;">Direct</span><span style="font-size:13px;font-weight:600;">42%</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.04);"><span style="font-size:13px;">Organic Search</span><span style="font-size:13px;font-weight:600;">31%</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.04);"><span style="font-size:13px;">Social Media</span><span style="font-size:13px;font-weight:600;">15%</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.04);"><span style="font-size:13px;">Email Campaign</span><span style="font-size:13px;font-weight:600;">8%</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;"><span style="font-size:13px;">Referral</span><span style="font-size:13px;font-weight:600;">4%</span></div>
+            </div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px;">
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:15px;margin-bottom:12px;"><i class="fas fa-star" style="color:var(--secondary);"></i> Top Rated Products</h4>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:13px;color:var(--secondary);"><i class="fas fa-star"></i> 4.8</span><span style="font-size:13px;">UltraBook Pro 16</span><span style="font-size:11px;color:var(--gray);">(234 reviews)</span></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:13px;color:var(--secondary);"><i class="fas fa-star"></i> 4.7</span><span style="font-size:13px;">SoundMax Wireless</span><span style="font-size:11px;color:var(--gray);">(876 reviews)</span></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:13px;color:var(--secondary);"><i class="fas fa-star"></i> 4.6</span><span style="font-size:13px;">PixelPro X15</span><span style="font-size:11px;color:var(--gray);">(567 reviews)</span></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:13px;color:var(--secondary);"><i class="fas fa-star"></i> 4.5</span><span style="font-size:13px;">SmartView 4K 55</span><span style="font-size:11px;color:var(--gray);">(189 reviews)</span></div>
+            </div>
+          </div>
+          <div style="background:var(--light);border-radius:var(--radius);padding:20px;">
+            <h4 style="font-weight:600;font-size:15px;margin-bottom:12px;"><i class="fas fa-clock" style="color:var(--primary);"></i> Weekly Trends (Last 7 Days)</h4>
+            <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;">
+              <div><p style="font-size:10px;color:var(--gray);">Mon</p><p style="font-size:14px;font-weight:700;color:var(--primary);">₹4.2L</p></div>
+              <div><p style="font-size:10px;color:var(--gray);">Tue</p><p style="font-size:14px;font-weight:700;color:var(--primary);">₹3.8L</p></div>
+              <div><p style="font-size:10px;color:var(--gray);">Wed</p><p style="font-size:14px;font-weight:700;color:var(--primary);">₹5.1L</p></div>
+              <div><p style="font-size:10px;color:var(--gray);">Thu</p><p style="font-size:14px;font-weight:700;color:var(--primary);">₹4.5L</p></div>
+              <div><p style="font-size:10px;color:var(--gray);">Fri</p><p style="font-size:14px;font-weight:700;color:var(--primary);">₹6.2L</p></div>
+              <div><p style="font-size:10px;color:var(--gray);">Sat</p><p style="font-size:14px;font-weight:700;color:var(--primary);">₹7.8L</p></div>
+              <div><p style="font-size:10px;color:var(--gray);">Sun</p><p style="font-size:14px;font-weight:700;color:var(--primary);">₹3.2L</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SETTINGS TAB ===== -->
+      <div class="dash-tab" id="tab-settings" style="display:none;">
+        <div class="dash-header">
+          <h2><i class="fas fa-cog" style="color:var(--primary);"></i> Store Settings</h2>
+          <p>Configure all store preferences — general info, shipping, payments, taxes, and system configurations.</p>
+        </div>
+        <div class="settings-grid">
+          <div class="settings-col">
+            <div style="margin-bottom:25px;">
+              <h4 style="font-weight:600;font-size:16px;margin-bottom:15px;"><i class="fas fa-store" style="color:var(--primary);"></i> General Settings</h4>
+              <div class="form-group">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Store Name</label>
+                <input type="text" value="TechStore" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Support Email</label>
+                <input type="email" value="support@techstore.in" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Support Phone</label>
+                <input type="text" value="0427-234567" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Currency</label>
+                <select style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;">
+                  <option>INR (₹)</option>
+                  <option>USD ($)</option>
+                  <option>EUR (€)</option>
+                </select>
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Store Status</label>
+                <select style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;">
+                  <option>Active — Store is live</option>
+                  <option>Maintenance — Disabled for customers</option>
+                  <option>Closed — Temporarily shut down</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <h4 style="font-weight:600;font-size:16px;margin-bottom:15px;"><i class="fas fa-truck" style="color:var(--accent);"></i> Shipping Configuration</h4>
+              <div class="form-group">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Free Shipping Threshold</label>
+                <input type="text" value="₹999" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Standard Delivery (days)</label>
+                <input type="text" value="3-7" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Express Delivery (days)</label>
+                <input type="text" value="1-2" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Return Window (days)</label>
+                <input type="text" value="30" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+            </div>
+          </div>
+          <div class="settings-col">
+            <div style="margin-bottom:25px;">
+              <h4 style="font-weight:600;font-size:16px;margin-bottom:15px;"><i class="fas fa-credit-card" style="color:var(--secondary);"></i> Payment Configuration</h4>
+              <div class="form-group">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Accepted Payment Methods</label>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+                  <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" checked> UPI</label>
+                  <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" checked> Credit Card</label>
+                  <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" checked> Net Banking</label>
+                  <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" checked> COD</label>
+                  <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox"> PayPal</label>
+                </div>
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Payment Gateway</label>
+                <select style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;">
+                  <option>Razorpay (Default)</option>
+                  <option>PayU</option>
+                  <option>CCAvenue</option>
+                  <option>Cashfree</option>
+                </select>
+              </div>
+            </div>
+            <div style="margin-bottom:25px;">
+              <h4 style="font-weight:600;font-size:16px;margin-bottom:15px;"><i class="fas fa-percent" style="color:var(--accent);"></i> Tax Configuration</h4>
+              <div class="form-group">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">GST Registration No.</label>
+                <input type="text" value="27AABCU9603R1ZX" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Default Tax Rate (%)</label>
+                <input type="text" value="18" style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;box-sizing:border-box;">
+              </div>
+              <div class="form-group" style="margin-top:15px;">
+                <label style="font-weight:600;font-size:13px;display:block;margin-bottom:5px;">Tax Inclusive Pricing</label>
+                <select style="width:100%;padding:10px 14px;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;">
+                  <option>Yes — Prices include tax</option>
+                  <option>No — Tax added at checkout</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <h4 style="font-weight:600;font-size:16px;margin-bottom:15px;"><i class="fas fa-bell" style="color:var(--secondary);"></i> Notification Settings</h4>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;"><input type="checkbox" checked> Email order confirmations</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;"><input type="checkbox" checked> SMS shipping updates</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;"><input type="checkbox" checked> Low stock alerts</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;"><input type="checkbox"> Weekly sales report</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;"><input type="checkbox"> New user registration alerts</label>
+              </div>
+            </div>
+            <div style="margin-top:25px;display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="404.html" class="btn btn-primary" style="padding:10px 30px;"><i class="fas fa-save"></i> Save All Settings</a>
+              <a href="404.html" style="padding:10px 30px;color:var(--gray);text-decoration:none;border:2px solid var(--light-gray);border-radius:var(--radius-sm);font-size:14px;">Reset to Default</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
